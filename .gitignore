@@ -24,3 +24,6 @@ npm-debug.log*
 coverage/
 supabase/.temp/
 supabase/.branches/
+
+# graphify code map (local output)
+graphify-out/
